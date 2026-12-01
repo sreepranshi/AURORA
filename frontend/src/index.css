@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #08151a;
+    color: #d7e5ec;
+  }
+
+  /* Suppress duplicate Chromium ::picker-icon so only @tailwindcss/forms chevron renders */
+  select::picker-icon {
+    display: none;
+  }
+
+  /* Native modal dialog scroll containment & backdrop */
+  dialog:modal {
+    overscroll-behavior: contain;
+  }
+
+  dialog::backdrop {
+    overflow: hidden;
+    overscroll-behavior: contain;
+    background: rgb(0 0 0 / 0.68);
+  }
+
+  /* Keep browser autofill consistent with dark surface inputs */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  select:-webkit-autofill {
+    -webkit-text-fill-color: #d7e5ec;
+    -webkit-box-shadow: 0 0 0 1000px #041015 inset;
+    transition: background-color 5000s ease-in-out 0s;
+    caret-color: #5ff3ec;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
