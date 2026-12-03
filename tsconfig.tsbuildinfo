@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/auroralogo.tsx","./src/components/button.tsx","./src/components/formfield.tsx","./src/components/geometricgridbackground.tsx","./src/components/materialicon.tsx","./src/components/statusbanner.tsx","./src/context/authcontext.tsx","./src/pages/loginpage.tsx","./src/types/auth.ts"],"version":"5.9.3"}
