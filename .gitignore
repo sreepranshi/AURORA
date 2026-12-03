@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+backend/supabase/.env.local
+backend/supabase/.temp/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
